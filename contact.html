@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact AURA | Resorts & Private Homes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #F5F5DC;
+            color: #2c2e27;
+            padding-top: 82px;
+        }
+
+        .enquiry-section {
+            background-color: #e9e7df;
+            padding: 85px 8%;
+            text-align: center;
+        }
+
+        .enquiry-section p {
+            color: #68675f;
+            margin-bottom: 35px;
+        }
+
+        .enquiry-form {
+            max-width: 650px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-group {
+            flex: 1;
+            margin-bottom: 22px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #c9c6bc;
+            background: #f7f5f0;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            display: inline-block;
+            padding: 16px 35px;
+            background: #555d49;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            background: #343b2d;
+        }
+
+        .additional-section {
+            width: 84%;
+            margin: 90px auto;
+        }
+
+        details {
+            border-top: 1px solid #c9c6bc;
+            padding: 25px 5px;
+        }
+
+        details:last-child {
+            border-bottom: 1px solid #c9c6bc;
+        }
+
+        summary {
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+        }
+
+        summary::after {
+            content: "+";
+            font-family: 'DM Sans', sans-serif;
+            font-size: 25px;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        details p {
+            color: #68675f;
+            line-height: 1.9;
+            padding-top: 20px;
+            font-size: 14px;
+        }
+
+        details a {
+            color: #555d49;
+            text-decoration: none;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color:white ;
+            z-index: 1000;
+            padding: 25px 5%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #797979;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            letter-spacing: 7px;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 18px;
+        }
+
+        nav a {
+            white-space: nowrap;
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo"> ♧AURA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="ourrestort.html">Our Resorts</a>
+           
+            <a href="food.html">DINNING</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ENQUIRY FORM -->
+    <section class="enquiry-section">
+
+        <div class="small-heading">Let's plan something special</div>
+
+        <h2 class="section-title">Send Us an Enquiry</h2>
+
+        <p>
+            Tell us a little about what you're looking for.
+            Our team would love to hear from you.
+        </p>
+
+        <form class="enquiry-form" action="#" method="post">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Enquiry Type</label>
+                    <select id="subject" name="subject">
+                        <option value="">Select an option</option>
+                        <option>Room Reservation</option>
+                        <option>Private Homes</option>
+                        <option>Special Experiences</option>
+                        <option>Events & Celebrations</option>
+                        <option>General Enquiry</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" placeholder="How can we assist you?"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Send Enquiry
+            </button>
+
+        </form>
+    </section>
+
+    <!-- CAREERS AND MEDIA -->
+    <section class="additional-section">
+
+        <div class="small-heading">Connect with AURA</div>
+
+        <h2 class="section-title">Other Enquiries</h2>
+
+        <details>
+            <summary>Careers at AURA</summary>
+
+            <p>
+                Become part of a team that believes in exceptional
+                hospitality, meaningful experiences and unforgettable
+                guest journeys.
+                <br><br>
+                For career opportunities, contact:
+                <a href="mailto:careers@aura.example">
+                    careers@aura.example
+                </a>
+            </p>
+        </details>
+
+        <details>
+            <summary>Press & Media</summary>
+
+            <p>
+                For media enquiries, press information, collaborations
+                and brand-related requests, please reach out to our
+                communications team.
+                <br><br>
+                <a href="mailto:media@aura.example">
+                    media@aura.example
+                </a>
+            </p>
+        </details>
+
+    </section>
+
+</body>
+
+</html>

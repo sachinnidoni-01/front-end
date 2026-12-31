@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Lumièr</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
+
+    body {
+      font-family: Poppins;
+      color: #f3f5f4;
+      background: linear-gradient(#121616, #223335, #4a6264);
+      text-align: center
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Playfair Display', serif
+    }
+
+    h1 {
+      font-size: 46px;
+      color: #e6c675;
+      line-height: 1.2
+    }
+
+    .title {
+      font-size: 34px;
+      margin: 70px 0 40px
+    }
+
+    p {
+      font-size: 13px;
+      color: #dce5e4;
+      line-height: 1.6
+    }
+
+    .btn {
+      background: linear-gradient(#f3d27d, #d4a142);
+      color: #111;
+      padding: 11px 26px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-block;
+      margin: 5px;
+      font-size: 14px
+    }
+
+    .row {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      text-align: left
+    }
+
+    .box {
+      background: rgba(255, 255, 255, .07);
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .4)
+    }
+
+    img {
+      object-fit: cover;
+      border-radius: 14px
+    }
+
+    /* Why Choose */
+    .why {
+      margin-bottom: 40px;
+      padding-right: 30px
+    }
+
+    .why img {
+      width: 290px;
+      height: 195px
+    }
+
+    .rev {
+      flex-direction: row-reverse;
+      text-align: right;
+      padding: 0 0 0 30px
+    }
+
+    .why h3 {
+      font-size: 25px;
+      margin-bottom: 10px
+    }
+
+    /* Menu + Gallery + Review ke liye grid */
+    .grid {
+      display: grid;
+      gap: 20px;
+      text-align: left
+    }
+
+    .menu {
+      grid-template-columns: repeat(3, 1fr)
+    }
+
+    .menu img {
+      width: 100%;
+      height: 160px;
+      border-radius: 14px 14px 0 0
+    }
+
+    .menu div {
+      padding: 15px
+    }
+
+    .stars {
+      color: #e6c675;
+      letter-spacing: 2px
+    }
+
+    .gal {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px
+    }
+
+    .gal img {
+      width: 100%;
+      height: 170px;
+      filter: grayscale(40%)
+    }
+
+    .rev2 {
+      grid-template-columns: 1fr 1fr
+    }
+
+    .review {
+      padding: 18px
+    }
+
+    .review img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%
+    }
+
+    .chef {
+      padding: 20px;
+      margin-top: 50px
+    }
+
+    .chef img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%
+    }
+
+    .story h2 {
+      font-size: 32px;
+      flex: 1
+    }
+
+    .story p {
+      flex: 2
+    }
+
+    .footer {
+      margin-top: 80px;
+      letter-spacing: 6px
+    }
+
+    @media(max-width:700px) {
+      h1 {
+        font-size: 34px
+      }
+
+      .row {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px
+      }
+
+      .why img {
+        width: 100%
+      }
+
+      .menu,
+      .rev2 {
+        grid-template-columns: 1fr
+      }
+
+      .gal {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- Hero -->
+    <h1>Experience Fine Dining<br>Like Never Before</h1>
+    <p style="max-width:520px;margin:20px auto 30px">Indulge in thoughtfully crafted dishes where rich flavors, elegant
+      ambience, and warm hospitality come together.</p>
+    <a class="btn" href="#">Reserve Your Table</a><a class="btn" href="#menu">View Menu</a>
+
+    <!-- Why Choose -->
+    <h2 class="title">Why Choose Lumièr</h2>
+    <div class="row box why"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700">
+      <div>
+        <h3>Fine-Dining Inspired Cuisine</h3>
+        <p>Crafted with premium ingredients and refined culinary techniques.</p>
+      </div>
+    </div>
+    <div class="row box why rev"><img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=700">
+      <div>
+        <h3>Elegant Ambience</h3>
+        <p>A warm, luxurious setting designed for memorable evenings.</p>
+      </div>
+    </div>
+    <div class="row box why"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=700">
+      <div>
+        <h3>Signature Mocktails & Beverages</h3>
+        <p>Handcrafted non-alcoholic drinks blended to pair perfectly with every dish.</p>
+      </div>
+    </div>
+
+    <!-- Menu -->
+    <div class="row" style="justify-content:space-between;margin:70px 0 25px">
+      <h2 style="font-size:30px">Our Signature Creations</h2><a href="#" style="color:#e6c675;font-size:13px">Explore
+        Full Menu →</a>
+    </div>
+    <div class="grid menu" id="menu">
+      <div class="box"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=500">
+        <div>
+          <h3>Truffle Mushroom Risotto</h3>
+          <p>Creamy Arborio rice infused with black truffle.</p>
+          <p class="stars">★★★★★</p>
+        </div>
+      </div>
+      <div class="box"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500">
+        <div>
+          <h3>Herb-Crusted Lamb Rack</h3>
+          <p>Perfectly roasted lamb with seasonal vegetables.</p>
+          <p class="stars">★★★★★</p>
+        </div>
+      </div>
+      <div class="box"><img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=500">
+        <div>
+          <h3>Lobster Thermidor</h3>
+          <p>Classic French preparation with rich, velvety sauce.</p>
+          <p class="stars">★★★★★</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Story + Chef -->
+    <div class="row story" style="margin-top:70px">
+      <h2>A Story of Passion & Perfection</h2>
+      <p>At Lumièr, dining is more than a meal, it is an experience. Founded with a vision to redefine fine dining,
+        Lumièr blends modern French cuisine with timeless elegance.<br><br>Every plate is thoughtfully crafted, every
+        detail carefully considered.</p>
+    </div>
+    <div class="row box chef"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500">
+      <div>
+        <h2 style="font-size:30px;margin-bottom:10px">Meet Our Head Chef</h2>
+        <p>With years of experience in fine dining, our head chef brings passion, creativity and perfection to every
+          dish.</p>
+      </div>
+    </div>
+
+    <!-- Gallery -->
+    <h2 class="title">A Glimpse of Lumièr</h2>
+    <div class="grid gal">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500"><img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500"><img
+        src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=500">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500"><img
+        src="https://images.unsplash.com/photo-1466978913421-501180b1ec31?w=500"><img
+        src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=500">
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500"><img
+        src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=500"><img
+        src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500">
+    </div>
+
+    <!-- Reserve -->
+    <h2 class="title">Reserve Your Table Today</h2>
+    <p style="max-width:500px;margin:0 auto 25px">Whether it's a romantic dinner, business meeting, or special
+      celebration, Lumièr is the perfect destination.</p>
+    <a class="btn" href="#">Reserve Your Table</a>
+
+    <!-- Reviews -->
+    <h2 class="title">What Our Guests Say</h2>
+    <div class="grid rev2">
+      <div class="row box review"><img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <div><b>David L. <span class="stars">★★★★★</span></b>
+          <p>Amazing food and beautiful ambience.</p>
+        </div>
+      </div>
+      <div class="row box review"><img src="https://randomuser.me/api/portraits/men/45.jpg">
+        <div><b>Omar H. <span class="stars">★★★★★</span></b>
+          <p>Every dish was perfect. Service was excellent.</p>
+        </div>
+      </div>
+      <div class="row box review"><img src="https://randomuser.me/api/portraits/men/22.jpg">
+        <div><b>Yelha M. <span class="stars">★★★★★</span></b>
+          <p>Loved the mocktails and elegant interior.</p>
+        </div>
+      </div>
+      <div class="row box review"><img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <div><b>Laila <span class="stars">★★★★★</span></b>
+          <p>Perfect place for a special dinner.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="footer">LUMIÈRE</h2>
+    <p>Experience Fine Dining Like Never Before</p>
+  </div>
+</body>
+
+</html>
